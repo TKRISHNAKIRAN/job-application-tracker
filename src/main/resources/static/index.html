@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Tracker</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1>Job Application Tracker</h1>
+    <p>Track applications, interviews, and follow-ups in one place.</p>
+  </header>
+  <main>
+    <section class="stats" id="stats"></section>
+    <section class="panel">
+      <input id="search" type="search" placeholder="Search company or role">
+      <select id="statusFilter">
+        <option value="">All statuses</option>
+        <option>Applied</option><option>Assessment</option><option>Interview</option>
+        <option>Offer</option><option>Rejected</option>
+      </select>
+    </section>
+    <section id="applications" class="grid"></section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

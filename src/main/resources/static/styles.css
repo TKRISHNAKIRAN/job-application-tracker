@@ -1,0 +1,10 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; background: #f4f7fb; color: #172033; }
+header { padding: 42px 6vw; background: #102a4c; color: white; }
+main { padding: 24px 6vw; }
+.stats, .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.card, .panel { background: white; border-radius: 16px; padding: 18px; box-shadow: 0 8px 24px rgba(16,42,76,.08); }
+.panel { display: flex; gap: 12px; margin: 20px 0; }
+input, select { padding: 12px; border: 1px solid #cbd5e1; border-radius: 10px; }
+input { flex: 1; }
+.badge { display: inline-block; padding: 5px 10px; border-radius: 999px; background: #e0ecff; color: #174a8b; font-weight: 700; }

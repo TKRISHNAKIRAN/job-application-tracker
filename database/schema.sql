@@ -1,0 +1,16 @@
+CREATE DATABASE IF NOT EXISTS job_tracker;
+USE job_tracker;
+
+CREATE TABLE IF NOT EXISTS applications (
+    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+    company VARCHAR(120) NOT NULL,
+    role VARCHAR(120) NOT NULL,
+    location VARCHAR(120),
+    status VARCHAR(30) NOT NULL,
+    applied_date DATE,
+    interview_date DATE,
+    job_link VARCHAR(500),
+    notes TEXT,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+    updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+);
